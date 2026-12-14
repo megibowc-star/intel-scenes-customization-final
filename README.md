@@ -5,7 +5,7 @@
 Custom PyTorch components (activations, layers, losses and metrics) for scene recognition on the Intel Image Classification dataset (6 classes), compared against a baseline, an augmented model and transfer learning. The fine-tuned ResNet-18 scored best, with 0.9326 test macro-F1 and 93.2% test accuracy.
 
 ## Submission details
-- **Commit hash for grading:** TODO_COMMIT_HASH
+- **Commit hash for grading:** `e9b844ace0a6b50fd092cbbf5615daf530fc224c`
 - **Tag / release:** `v1.0-submission`
 - **Repository visibility:** Public
 - **Instructor GitHub username(s):** Not needed (public repo)
