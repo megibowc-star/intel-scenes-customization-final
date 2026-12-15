@@ -66,4 +66,4 @@ Test-set results for all ten runs (validation macro-F1 chose the best model, and
 The written report is in [`report.md`](report.md).
 
 ## AI use disclosure
-I used Claude (Anthropic) for code review, debugging, and documentation help per the course AI policy. The custom components come from my own Project 7 submission, with the class count changed from 10 to 6.
+I used Claude (Anthropic) for code review, debugging, and documentation help per the course AI policy.
